@@ -1,0 +1,4 @@
+1,.where exactly new student stored?
+then ew student is stored in the students list(global list in app.py)because add_student()appends the student dictionary to that list.
+2.why redirect is used in def add student function instead of student added succesfully?
+rediret means user submit the form ,backend processes and browser is sent to another url 
